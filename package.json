@@ -6,13 +6,16 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "next lint",
+    "prebuild": "node scripts/prepare-monaco.cjs",
+    "predev": "node scripts/prepare-monaco.cjs"
   },
   "dependencies": {
     "@monaco-editor/react": "^4.6.0",
     "next": "14.2.7",
     "react": "^18",
-    "react-dom": "^18"
+    "react-dom": "^18",
+    "monaco-editor": "0.51.0"
   },
   "devDependencies": {
     "@types/node": "^20",
